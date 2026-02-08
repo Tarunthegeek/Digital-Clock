@@ -1,22 +1,47 @@
-body{
-    margin: 0;
-    background-image: url(background.jpg);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-#container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+body {
+  min-height: 100vh;
+  background-image: url("background.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-#clock{
-    font-family: "Bitcount Single", system-ui;
-    font-size: 6.5rem;
-    font-weight: 300;
-    text-align: center;
+#container {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
+#clock {
+  font-family: "Bitcount Single", system-ui;
+  font-weight: 300;
+  text-align: center;
+  white-space: nowrap;
+
+  /* Responsive magic */
+  font-size: clamp(2.5rem, 10vw, 6.5rem);
+  letter-spacing: 4px;
+
+  color: #000;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Extra small phones */
+@media (max-width: 360px) {
+  #clock {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+  }
 }
