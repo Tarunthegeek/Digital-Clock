@@ -1,15 +1,3 @@
-.bitcount-single-<uniquifier> {
-  font-family: "Bitcount Single", system-ui;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "slnt" 0,
-    "CRSV" 0.5,
-    "ELSH" 0,
-    "ELXP" 0;
-}
-
 body{
     margin: 0;
     background-image: url(background.jpg);
@@ -23,7 +11,6 @@ body{
     justify-content: center;
     align-items: center;
     height: 100vh;
-    border: 2px solid;
 }
 
 #clock{
@@ -31,5 +18,5 @@ body{
     font-size: 6.5rem;
     font-weight: 300;
     text-align: center;
-    
+
 }
